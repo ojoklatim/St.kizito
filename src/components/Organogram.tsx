@@ -149,68 +149,34 @@ export const Organogram = () => {
 
   // Institutional Data Structure
   const data = {
-    name: getContent("organogram", "director_name", "Director's Office"),
-    title: "Executive Director",
-    subtitle: "Elyon Schools Board",
-    imageUrl: getContent("organogram", "director_photo", ""),
+    name: getContent("organogram", "governance_name", "School Board of Governors"),
+    title: "Governing Body",
+    subtitle: "Kampala Archdiocese",
+    imageUrl: getContent("organogram", "governance_photo", ""),
     children: [
       {
-        name: getContent("organogram", "principal_name", "Principal's Office"),
-        title: "Principal",
-        subtitle: "Group Management",
-        imageUrl: getContent("organogram", "principal_photo", ""),
+        name: getContent("organogram", "headteacher_name", "Headteacher's Office"),
+        title: "Headteacher",
+        subtitle: "St. Kizito Bugolobi",
+        imageUrl: getContent("organogram", "headteacher_photo", ""),
         children: [
           {
-            name: getContent("organogram", "mutungo_headmaster_name", "Mutungo Campus"),
-            title: "Headmaster",
-            subtitle: "Mutungo Primary",
-            imageUrl: getContent("organogram", "mutungo_headmaster_photo", ""),
-            children: [
-              {
-                name: getContent("organogram", "mutungo_admin_name", "Admin Office"),
-                title: "Deputy Administrator",
-                subtitle: "Ops & Logistics",
-                imageUrl: getContent("organogram", "mutungo_admin_photo", ""),
-              },
-              {
-                name: getContent("organogram", "mutungo_curriculum_name", "Curriculum Dept"),
-                title: "Head of Curriculum",
-                subtitle: "Academic Strategy",
-                imageUrl: getContent("organogram", "mutungo_curriculum_photo", ""),
-              },
-              {
-                name: getContent("organogram", "mutungo_academics_name", "Academics Office"),
-                title: "Deputy Academics",
-                subtitle: "Standards & Exams",
-                imageUrl: getContent("organogram", "mutungo_academics_photo", ""),
-              }
-            ]
+            name: getContent("organogram", "deputy_admin_name", "Administration"),
+            title: "Deputy Headteacher",
+            subtitle: "Administration",
+            imageUrl: getContent("organogram", "deputy_admin_photo", ""),
           },
           {
-            name: getContent("organogram", "nsangi_headmaster_name", "Nsangi Campus"),
-            title: "Headmaster",
-            subtitle: "Nsangi Primary",
-            imageUrl: getContent("organogram", "nsangi_headmaster_photo", ""),
-            children: [
-              {
-                name: getContent("organogram", "nsangi_admin_name", "Admin Office"),
-                title: "Deputy Administrator",
-                subtitle: "Ops & Logistics",
-                imageUrl: getContent("organogram", "nsangi_admin_photo", ""),
-              },
-              {
-                name: getContent("organogram", "nsangi_curriculum_name", "Curriculum Dept"),
-                title: "Head of Curriculum",
-                subtitle: "Academic Strategy",
-                imageUrl: getContent("organogram", "nsangi_curriculum_photo", ""),
-              },
-              {
-                name: getContent("organogram", "nsangi_academics_name", "Academics Office"),
-                title: "Deputy Academics",
-                subtitle: "Standards & Exams",
-                imageUrl: getContent("organogram", "nsangi_academics_photo", ""),
-              }
-            ]
+            name: getContent("organogram", "deputy_academics_name", "Academics"),
+            title: "Deputy Headteacher",
+            subtitle: "Academics",
+            imageUrl: getContent("organogram", "deputy_academics_photo", ""),
+          },
+          {
+            name: getContent("organogram", "dos_name", "Director of Studies"),
+            title: "D.O.S",
+            subtitle: "Academic Standards",
+            imageUrl: getContent("organogram", "dos_photo", ""),
           }
         ]
       }
@@ -283,7 +249,7 @@ export const Organogram = () => {
       <div className="hidden md:flex items-center justify-center gap-3 mt-8">
         <div className="bg-white/90 backdrop-blur-md p-3 px-5 rounded-full border border-stone-200 shadow-xl flex items-center gap-3">
           <Sparkles size={16} className="text-[#8b7355] animate-spin-slow" />
-          <span className="text-[10px] font-bold text-[#4a3728] uppercase tracking-wider">Drag or swipe to explore campuses</span>
+          <span className="text-[10px] font-bold text-[#4a3728] uppercase tracking-wider">Scroll to explore our leadership</span>
         </div>
       </div>
     </div>

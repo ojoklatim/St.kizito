@@ -59,7 +59,7 @@ const Admissions = () => {
               {getContent("hero", "title", "Admissions")}
             </h1>
             <p className="font-inter text-lg">
-              {getContent("hero", "subtitle", "Join the Elyon School family - Where every child's potential is nurtured")}
+              {getContent("hero", "subtitle", "Join the St. Kizito Primary School family - Nurturing faith, discipline, and academic excellence.")}
             </p>
           </div>
         </div>
@@ -69,7 +69,7 @@ const Admissions = () => {
       <section className="py-16">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="font-poppins text-3xl md:text-4xl font-bold text-center mb-12">
-            {getContent("process", "title", "Enrollment Process")}
+            {getContent("process", "title", "Admission Process")}
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-6xl mx-auto">
@@ -79,10 +79,10 @@ const Admissions = () => {
                   1
                 </div>
                 <h3 className="font-poppins text-lg font-semibold mb-2">
-                  {getContent("process", "step1_title", "Submit Inquiry")}
+                  Visit Office
                 </h3>
                 <p className="font-inter text-sm text-muted-foreground">
-                  {getContent("process", "step1_desc", "Fill out the inquiry form below or contact us directly")}
+                  Visit the school office along Port Bell Road to pick up an admission form.
                 </p>
               </CardContent>
             </Card>
@@ -93,10 +93,10 @@ const Admissions = () => {
                   2
                 </div>
                 <h3 className="font-poppins text-lg font-semibold mb-2">
-                  {getContent("process", "step2_title", "Schedule Visit")}
+                  Submit Documents
                 </h3>
                 <p className="font-inter text-sm text-muted-foreground">
-                  {getContent("process", "step2_desc", "Tour our campus and meet with our admissions team")}
+                  Return the completed form with all required supporting documents.
                 </p>
               </CardContent>
             </Card>
@@ -107,10 +107,10 @@ const Admissions = () => {
                   3
                 </div>
                 <h3 className="font-poppins text-lg font-semibold mb-2">
-                  {getContent("process", "step3_title", "Complete Application")}
+                  Assessment
                 </h3>
                 <p className="font-inter text-sm text-muted-foreground">
-                  {getContent("process", "step3_desc", "Submit required documents and application forms")}
+                  The child may undergo a brief interview or assessment for placement.
                 </p>
               </CardContent>
             </Card>
@@ -121,10 +121,10 @@ const Admissions = () => {
                   4
                 </div>
                 <h3 className="font-poppins text-lg font-semibold mb-2">
-                  {getContent("process", "step4_title", "Enrollment")}
+                  Enrollment
                 </h3>
                 <p className="font-inter text-sm text-muted-foreground">
-                  {getContent("process", "step4_desc", "Receive confirmation and complete enrollment")}
+                  Pay the required fees to secure the vacancy and receive enrollment package.
                 </p>
               </CardContent>
             </Card>
@@ -137,78 +137,63 @@ const Admissions = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="font-poppins text-3xl md:text-4xl font-bold text-center mb-12">
-              {getContent("requirements", "title", "Admission Requirements")}
+              Admission Requirements
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <Card>
                 <CardHeader>
                   <CardTitle className="font-poppins text-xl">
-                    {getContent("requirements", "documents_title", "Required Documents")}
+                    Required Documents
                   </CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-2">
+                <CardContent className="space-y-4">
                   <div className="flex items-start gap-2">
-                    <CheckCircle2 className="h-5 w-5 text-accent mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                     <p className="font-inter text-muted-foreground">
-                      {getContent("requirements", "doc1", "Child's birth certificate")}
+                      Completed Admission Form
                     </p>
                   </div>
                   <div className="flex items-start gap-2">
-                    <CheckCircle2 className="h-5 w-5 text-accent mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                     <p className="font-inter text-muted-foreground">
-                      {getContent("requirements", "doc2", "Immunization records")}
+                      Copy of Child's Birth Certificate
                     </p>
                   </div>
                   <div className="flex items-start gap-2">
-                    <CheckCircle2 className="h-5 w-5 text-accent mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                     <p className="font-inter text-muted-foreground">
-                      {getContent("requirements", "doc3", "Recent passport photos")}
+                      Report card from previous school (where applicable)
                     </p>
                   </div>
                   <div className="flex items-start gap-2">
-                    <CheckCircle2 className="h-5 w-5 text-accent mt-0.5 flex-shrink-0" />
+                    <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                     <p className="font-inter text-muted-foreground">
-                      {getContent("requirements", "doc4", "Previous school records (if applicable)")}
-                    </p>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <CheckCircle2 className="h-5 w-5 text-accent mt-0.5 flex-shrink-0" />
-                    <p className="font-inter text-muted-foreground">
-                      {getContent("requirements", "doc5", "Parent/Guardian ID copies")}
+                      Two (2) recent passport size photos of the child
                     </p>
                   </div>
                 </CardContent>
               </Card>
 
-              <Card>
+              <Card className="bg-primary text-white">
                 <CardHeader>
                   <CardTitle className="font-poppins text-xl">
-                    {getContent("requirements", "age_title", "Age Requirements")}
+                    Important Information
                   </CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-3">
-                  <div>
-                    <p className="font-inter font-semibold">
-                      {getContent("requirements", "age2_label", "Nursery:")}
-                    </p>
-                    <p className="font-inter text-sm text-muted-foreground">
-                      {getContent("requirements", "age2_value", "3-5 years old")}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="font-inter font-semibold">
-                      {getContent("requirements", "age3_label", "Primary 1:")}
-                    </p>
-                    <p className="font-inter text-sm text-muted-foreground">
-                      {getContent("requirements", "age3_value", "6 years old")}
+                <CardContent className="space-y-4">
+                  <p className="font-inter">
+                    Admission is open to all children regardless of background, provided they meet our academic and moral standards.
+                  </p>
+                  <div className="p-4 bg-white/10 rounded-lg">
+                    <p className="font-inter font-bold mb-1">Fee Payment:</p>
+                    <p className="font-inter text-sm">
+                      All fees must be paid through the bank or approved digital channels. The school does not accept cash at the office.
                     </p>
                   </div>
-                  <div>
-                    <p className="font-inter text-sm text-muted-foreground italic">
-                      {getContent("requirements", "age_note", "Age requirements as of January 1st of the enrollment year")}
-                    </p>
-                  </div>
+                  <p className="font-inter text-sm italic opacity-80">
+                    * Vacancies are subject to availability in each class.
+                  </p>
                 </CardContent>
               </Card>
             </div>
@@ -221,10 +206,10 @@ const Admissions = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto">
             <h2 className="font-poppins text-3xl md:text-4xl font-bold text-center mb-4">
-              {getContent("form", "title", "Enrollment Inquiry Form")}
+              Online Inquiry
             </h2>
             <p className="font-inter text-center text-muted-foreground mb-12">
-              {getContent("form", "description", "Fill out this form and our admissions team will contact you within 24 hours")}
+              Interested in joining? Send us an inquiry and our team will get back to you.
             </p>
 
             <Card>
@@ -235,7 +220,7 @@ const Admissions = () => {
                       <Label htmlFor="parentName" className="font-inter">Parent/Guardian Name *</Label>
                       <Input
                         id="parentName"
-                        placeholder="John Doe"
+                        placeholder="Full Name"
                         required
                         value={formData.parent_name}
                         onChange={(e) => setFormData({ ...formData, parent_name: e.target.value })}
@@ -255,12 +240,11 @@ const Admissions = () => {
                   </div>
 
                   <div className="space-y-2">
-                    <Label htmlFor="email" className="font-inter">Email Address *</Label>
+                    <Label htmlFor="email" className="font-inter">Email Address</Label>
                     <Input
                       id="email"
                       type="email"
-                      placeholder="john@example.com"
-                      required
+                      placeholder="email@example.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     />
@@ -271,38 +255,23 @@ const Admissions = () => {
                       <Label htmlFor="childName" className="font-inter">Child's Name *</Label>
                       <Input
                         id="childName"
-                        placeholder="Jane Doe"
+                        placeholder="Child's Full Name"
                         required
                         value={formData.child_name}
                         onChange={(e) => setFormData({ ...formData, child_name: e.target.value })}
                       />
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="age" className="font-inter">Child's Age *</Label>
-                      <Input
-                        id="age"
-                        type="number"
-                        placeholder="5"
-                        required
-                        value={formData.child_age}
-                        onChange={(e) => setFormData({ ...formData, child_age: e.target.value })}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div className="space-y-2">
-                      <Label htmlFor="program" className="font-inter">Program of Interest *</Label>
+                      <Label htmlFor="program" className="font-inter">Class of Interest *</Label>
                       <Select
                         value={formData.program}
                         onValueChange={(value) => setFormData({ ...formData, program: value })}
                         required
                       >
                         <SelectTrigger id="program">
-                          <SelectValue placeholder="Select program" />
+                          <SelectValue placeholder="Select class" />
                         </SelectTrigger>
                         <SelectContent>
-                          <SelectItem value="nursery">Nursery</SelectItem>
                           <SelectItem value="p1">Primary 1</SelectItem>
                           <SelectItem value="p2">Primary 2</SelectItem>
                           <SelectItem value="p3">Primary 3</SelectItem>
@@ -313,58 +282,32 @@ const Admissions = () => {
                         </SelectContent>
                       </Select>
                     </div>
-                    <div className="space-y-2">
-                      <Label htmlFor="campus" className="font-inter">Preferred Campus *</Label>
-                      <Select
-                        value={formData.preferred_campus}
-                        onValueChange={(value) => setFormData({ ...formData, preferred_campus: value })}
-                        required
-                      >
-                        <SelectTrigger id="campus">
-                          <SelectValue placeholder="Select campus" />
-                        </SelectTrigger>
-                        <SelectContent>
-                          {locations.length > 0 ? (
-                            locations.map((location) => (
-                              <SelectItem key={location.id} value={location.name.toLowerCase()}>
-                                {location.name}
-                              </SelectItem>
-                            ))
-                          ) : (
-                            <>
-                              <SelectItem value="mutungo">Mutungo</SelectItem>
-                              <SelectItem value="nsangi">Nsangi</SelectItem>
-                            </>
-                          )}
-                        </SelectContent>
-                      </Select>
-                    </div>
                   </div>
 
                   <div className="space-y-2">
                     <Label htmlFor="message" className="font-inter">Additional Information</Label>
                     <Textarea
                       id="message"
-                      placeholder="Tell us anything else you'd like us to know..."
+                      placeholder="Any specific questions or details?"
                       rows={4}
                       value={formData.additional_info}
                       onChange={(e) => setFormData({ ...formData, additional_info: e.target.value })}
                     />
                   </div>
 
-                  <Button type="submit" size="lg" className="w-full font-inter font-semibold" disabled={isSubmitting}>
+                  <Button type="submit" size="lg" className="w-full font-inter font-semibold bg-primary hover:bg-primary/90" disabled={isSubmitting}>
                     {isSubmitting ? (
                       <>
                         <Loader2 className="h-4 w-4 mr-2 animate-spin" />
                         Submitting...
                       </>
                     ) : (
-                      "Submit Inquiry"
+                      "Send Inquiry"
                     )}
                   </Button>
 
                   <p className="font-inter text-xs text-center text-muted-foreground">
-                    By submitting this form, you agree to be contacted by Elyon School regarding your inquiry
+                    By submitting this form, you agree to be contacted by St. Kizito Primary School regarding your inquiry
                   </p>
                 </form>
               </CardContent>
@@ -377,16 +320,23 @@ const Admissions = () => {
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-poppins text-3xl md:text-4xl font-bold mb-6">
-            {getContent("cta", "title", "Have Questions?")}
+            Still Have Questions?
           </h2>
           <p className="font-inter text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-            {getContent("cta", "description", "Our admissions team is here to help! Contact us directly or visit our Contact page for more ways to reach us.")}
+            Our admissions team is happy to assist you. Contact us directly or visit the school for a guided tour.
           </p>
-          <Link to="/contact">
-            <Button size="lg" variant="outline" className="font-inter">
-              Contact Admissions Team
-            </Button>
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link to="/contact">
+              <Button size="lg" className="font-inter w-full sm:w-auto">
+                Go to Contact Page
+              </Button>
+            </Link>
+            <a href="tel:+256414221191">
+              <Button size="lg" variant="outline" className="font-inter w-full sm:w-auto">
+                Call Us Now
+              </Button>
+            </a>
+          </div>
         </div>
       </section>
     </main>

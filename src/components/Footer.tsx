@@ -1,5 +1,5 @@
 import { Facebook, Instagram, Youtube, MapPin, Phone, Mail } from "lucide-react";
-import schoolBadge from "@/assets/school-badge-brown.png";
+import schoolBadge from "../assets/school-logo-final.png";
 import { useSiteContent } from "@/hooks/useSiteContent";
 
 const Footer = () => {
@@ -13,21 +13,21 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <img 
-                src={getFooterContent("brand", "logo", schoolBadge)} 
-                alt="Elyon School Badge" 
+                src={schoolBadge} 
+                alt="St. Kizito Primary School Badge" 
                 className="h-16 w-16 object-contain bg-white rounded-full p-1" 
               />
               <div className="flex flex-col">
                 <h3 className="font-poppins text-lg font-semibold">
-                  {getFooterContent("brand", "name", "Elyon Kindergarten & Primary School")}
+                  {getFooterContent("brand", "name", "St. Kizito Primary School Bugolobi")}
                 </h3>
                 <p className="font-inter text-sm italic text-primary-foreground/90">
-                  {getFooterContent("brand", "motto", "\"In God We Trust\"")}
+                  {getFooterContent("brand", "motto", "\"Study and Pray\"")}
                 </p>
               </div>
             </div>
             <p className="font-inter text-sm text-primary-foreground/80">
-              {getFooterContent("brand", "description", "Nurturing young minds with quality Christian education in Kampala, Uganda.")}
+              {getFooterContent("brand", "description", "Providing quality integrated education that promotes academic excellence and moral values.")}
             </p>
           </div>
 
@@ -35,10 +35,10 @@ const Footer = () => {
           <div>
             <h3 className="font-poppins text-lg font-semibold mb-4">Quick Links</h3>
             <ul className="space-y-2 font-inter text-sm">
-              <li><a href="/about" className="hover:text-secondary transition-colors">About Us</a></li>
-              <li><a href="/programs" className="hover:text-secondary transition-colors">Programs</a></li>
-              <li><a href="/campuses" className="hover:text-secondary transition-colors">Campuses</a></li>
-              <li><a href="/admissions" className="hover:text-secondary transition-colors">Admissions</a></li>
+              <li><a href="/about" className="hover:text-accent transition-colors">About Us</a></li>
+              <li><a href="/academics" className="hover:text-accent transition-colors">Academics</a></li>
+              <li><a href="/admissions" className="hover:text-accent transition-colors">Admissions</a></li>
+              <li><a href="/facilities" className="hover:text-accent transition-colors">Facilities</a></li>
             </ul>
           </div>
 
@@ -48,15 +48,15 @@ const Footer = () => {
             <ul className="space-y-3 font-inter text-sm">
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
-                <span>{getFooterContent("contact", "address", "Mutungo & Nsangi, Kampala, Uganda")}</span>
+                <span>{getFooterContent("contact", "address", "Bugolobi, Port Bell Road, Kampala, Uganda")}</span>
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 flex-shrink-0" />
-                <span>{getFooterContent("contact", "phone", "+256 XXX XXXXXX")}</span>
+                <span>{getFooterContent("contact", "phone", "+256 414 221191")}</span>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4 flex-shrink-0" />
-                <span>{getFooterContent("contact", "email", "info@elyonschool.com")}</span>
+                <span>{getFooterContent("contact", "email", "info@stkizitoprimary.sc.ug")}</span>
               </li>
             </ul>
           </div>
@@ -88,7 +88,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-8 text-center font-inter text-sm">
-          <p>&copy; {new Date().getFullYear()} {getFooterContent("brand", "name", "Elyon Kindergarten & Primary School")}. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} {getFooterContent("brand", "name", "St. Kizito Primary School Bugolobi")}. All rights reserved.</p>
         </div>
       </div>
     </footer>;

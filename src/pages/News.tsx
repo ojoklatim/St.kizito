@@ -37,7 +37,7 @@ const Blogs = () => {
             transition={{ duration: 0.6 }}
             className="font-poppins text-4xl md:text-5xl font-bold mb-4"
           >
-            {getContent("hero", "title", "School Blog")}
+            {getContent("hero", "title", "News & Events")}
           </motion.h1>
           <motion.p
             initial={{ opacity: 0 }}
@@ -45,7 +45,7 @@ const Blogs = () => {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="font-inter text-lg max-w-2xl mx-auto"
           >
-            {getContent("hero", "subtitle", "News, updates, and stories from our school community")}
+            {getContent("hero", "subtitle", "Stay updated with the latest news, events, and announcements from St. Kizito Primary School Bugolobi.")}
           </motion.p>
         </div>
       </section>

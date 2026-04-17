@@ -41,14 +41,14 @@ const Contact = () => {
   return (
     <main className="flex-1">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-accent to-accent/90 text-white py-20">
+      <section className="bg-gradient-to-r from-primary to-primary/90 text-white py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
-            <h1 className="font-poppins text-4xl md:text-5xl font-bold mb-6 text-primary">
+            <h1 className="font-poppins text-4xl md:text-5xl font-bold mb-6">
               {getContent("hero", "title", "Contact Us")}
             </h1>
-            <p className="font-inter text-lg text-primary">
-              {getContent("hero", "subtitle", "We'd love to hear from you! Reach out with any questions or to schedule a visit")}
+            <p className="font-inter text-lg">
+              {getContent("hero", "subtitle", "We'd love to hear from you! Reach out for inquiries, admissions, or any feedback.")}
             </p>
           </div>
         </div>
@@ -62,139 +62,58 @@ const Contact = () => {
             <div className="space-y-6">
               <div>
                 <h2 className="font-poppins text-3xl font-bold mb-6">
-                  {getContent("info", "heading", "Get In Touch")}
+                  Get In Touch
                 </h2>
                 <p className="font-inter text-muted-foreground mb-8">
-                  {getContent("info", "description", "Whether you're interested in enrollment, have questions about our programs, or just want to learn more about Elyon School, we're here to help.")}
+                  Whether you're interested in enrollment, have questions about our curriculum, or want to learn more about our school, our team is ready to assist you.
                 </p>
               </div>
 
-              {/* Dynamic School Locations */}
-              {locationsLoading ? (
-                <div className="flex items-center justify-center py-8">
-                  <Loader2 className="h-6 w-6 animate-spin text-primary" />
-                </div>
-              ) : locations.length > 0 ? (
-                locations.map((location) => (
-                  <Card key={location.id}>
-                    <CardHeader>
-                      <CardTitle className="font-poppins text-xl">
-                        {location.name}
-                      </CardTitle>
-                    </CardHeader>
-                    <CardContent className="space-y-4">
-                      <div className="flex items-start gap-3">
-                        <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                        <div>
-                          <p className="font-inter font-medium">Address</p>
-                          <p className="font-inter text-sm text-muted-foreground">
-                            {location.address}
-                          </p>
-                        </div>
-                      </div>
-                      {location.phone && (
-                        <div className="flex items-start gap-3">
-                          <Phone className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                          <div>
-                            <p className="font-inter font-medium">Phone</p>
-                            <p className="font-inter text-sm text-muted-foreground">
-                              {location.phone}
-                            </p>
-                          </div>
-                        </div>
-                      )}
-                      {location.email && (
-                        <div className="flex items-start gap-3">
-                          <Mail className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                          <div>
-                            <p className="font-inter font-medium">Email</p>
-                            <p className="font-inter text-sm text-muted-foreground">
-                              {location.email}
-                            </p>
-                          </div>
-                        </div>
-                      )}
-                    </CardContent>
-                  </Card>
-                ))
-              ) : (
-                <>
-                  {/* Fallback to site content if no locations in database */}
-                  <Card>
-                    <CardHeader>
-                      <CardTitle className="font-poppins text-xl">
-                        {getContent("mutungo", "title", "Mutungo Campus")}
-                      </CardTitle>
-                    </CardHeader>
-                    <CardContent className="space-y-4">
-                      <div className="flex items-start gap-3">
-                        <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                        <div>
-                          <p className="font-inter font-medium">Address</p>
-                          <p className="font-inter text-sm text-muted-foreground">
-                            {getContent("mutungo", "address", "Mutungo, Kampala, Uganda")}
-                          </p>
-                        </div>
-                      </div>
-                      <div className="flex items-start gap-3">
-                        <Phone className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                        <div>
-                          <p className="font-inter font-medium">Phone</p>
-                          <p className="font-inter text-sm text-muted-foreground">
-                            {getContent("mutungo", "phone", "+256 XXX XXXXXX")}
-                          </p>
-                        </div>
-                      </div>
-                      <div className="flex items-start gap-3">
-                        <Mail className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                        <div>
-                          <p className="font-inter font-medium">Email</p>
-                          <p className="font-inter text-sm text-muted-foreground">
-                            {getContent("mutungo", "email", "mutungo@elyonschool.com")}
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
-
-                  <Card>
-                    <CardHeader>
-                      <CardTitle className="font-poppins text-xl">
-                        {getContent("nsangi", "title", "Nsangi Campus")}
-                      </CardTitle>
-                    </CardHeader>
-                    <CardContent className="space-y-4">
-                      <div className="flex items-start gap-3">
-                        <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                        <div>
-                          <p className="font-inter font-medium">Address</p>
-                          <p className="font-inter text-sm text-muted-foreground">
-                            {getContent("nsangi", "address", "Nsangi, Wakiso District, Uganda")}
-                          </p>
-                        </div>
-                      </div>
-                      <div className="flex items-start gap-3">
-                        <Phone className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                        <div>
-                          <p className="font-inter font-medium">Phone</p>
-                          <p className="font-inter text-sm text-muted-foreground">
-                            {getContent("nsangi", "phone", "+256 XXX XXXXXX")}
-                          </p>
-                        </div>
-                      </div>
-                      <div className="flex items-start gap-3">
-                        <Mail className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                        <div>
-                          <p className="font-inter font-medium">Email</p>
-                          <p className="font-inter text-sm text-muted-foreground">
-                            {getContent("nsangi", "email", "nsangi@elyonschool.com")}
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
-                </>
-              )}
+              <Card>
+                <CardHeader>
+                  <CardTitle className="font-poppins text-xl">
+                    Main Office
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <div className="flex items-start gap-3">
+                    <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                    <div>
+                      <p className="font-inter font-medium">Physical Address</p>
+                      <p className="font-inter text-sm text-muted-foreground">
+                        Along Port Bell Road, Nakawa Division, Bugolobi, Kampala, Uganda
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <Mail className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                    <div>
+                      <p className="font-inter font-medium">Postal Address</p>
+                      <p className="font-inter text-sm text-muted-foreground">
+                        P.O. Box 6562, Kampala, Uganda
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <Phone className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                    <div>
+                      <p className="font-inter font-medium">Phone</p>
+                      <p className="font-inter text-sm text-muted-foreground">
+                        +256 414 221191
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <Mail className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                    <div>
+                      <p className="font-inter font-medium">Email</p>
+                      <p className="font-inter text-sm text-muted-foreground">
+                        info@stkizitoprimary.sc.ug
+                      </p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
 
               {/* Office Hours */}
               <Card>
@@ -206,13 +125,13 @@ const Contact = () => {
                 </CardHeader>
                 <CardContent>
                   <p className="font-inter text-muted-foreground">
-                    {getContent("hours", "weekdays", "Monday - Friday: 8:00 AM - 5:00 PM")}
+                    Monday - Friday: 8:00 AM - 5:00 PM
                   </p>
                   <p className="font-inter text-muted-foreground">
-                    {getContent("hours", "saturday", "Saturday: 9:00 AM - 1:00 PM")}
+                    Saturday: 9:00 AM - 1:00 PM
                   </p>
                   <p className="font-inter text-muted-foreground">
-                    {getContent("hours", "sunday", "Sunday: Closed")}
+                    Sunday: Closed
                   </p>
                 </CardContent>
               </Card>
@@ -220,17 +139,17 @@ const Contact = () => {
               {/* Social Media */}
               <Card>
                 <CardHeader>
-                  <CardTitle className="font-poppins text-xl">Follow Us</CardTitle>
+                  <CardTitle className="font-poppins text-xl">Follow Our Journey</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <div className="flex gap-4">
-                    <a href={getContent("social", "facebook", "#")} className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" aria-label="Facebook">
+                    <a href="#" className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" aria-label="Facebook">
                       <Facebook className="h-5 w-5" />
                     </a>
-                    <a href={getContent("social", "instagram", "#")} className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" aria-label="Instagram">
+                    <a href="#" className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" aria-label="Instagram">
                       <Instagram className="h-5 w-5" />
                     </a>
-                    <a href={getContent("social", "youtube", "#")} className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" aria-label="YouTube">
+                    <a href="#" className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" aria-label="YouTube">
                       <Youtube className="h-5 w-5" />
                     </a>
                   </div>
@@ -243,7 +162,7 @@ const Contact = () => {
               <Card>
                 <CardHeader>
                   <CardTitle className="font-poppins text-2xl">
-                    {getContent("form", "title", "Send Us a Message")}
+                    Send Us a Message
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -252,7 +171,7 @@ const Contact = () => {
                       <Label htmlFor="name" className="font-inter">Full Name *</Label>
                       <Input
                         id="name"
-                        placeholder="John Doe"
+                        placeholder="Your Name"
                         required
                         value={formData.full_name}
                         onChange={(e) => setFormData({ ...formData, full_name: e.target.value })}
@@ -260,23 +179,23 @@ const Contact = () => {
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="email" className="font-inter">Email Address *</Label>
+                      <Label htmlFor="email" className="font-inter">Email Address</Label>
                       <Input
                         id="email"
                         type="email"
-                        placeholder="john@example.com"
-                        required
+                        placeholder="email@example.com"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       />
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="phone" className="font-inter">Phone Number</Label>
+                      <Label htmlFor="phone" className="font-inter">Phone Number *</Label>
                       <Input
                         id="phone"
                         type="tel"
                         placeholder="+256 XXX XXXXXX"
+                        required
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       />
@@ -286,7 +205,7 @@ const Contact = () => {
                       <Label htmlFor="subject" className="font-inter">Subject *</Label>
                       <Input
                         id="subject"
-                        placeholder="General Inquiry"
+                        placeholder="e.g. Admission Inquiry"
                         required
                         value={formData.subject}
                         onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
@@ -297,7 +216,7 @@ const Contact = () => {
                       <Label htmlFor="message" className="font-inter">Message *</Label>
                       <Textarea
                         id="message"
-                        placeholder="Tell us how we can help you..."
+                        placeholder="How can we help you?"
                         rows={6}
                         required
                         value={formData.message}
@@ -305,7 +224,7 @@ const Contact = () => {
                       />
                     </div>
 
-                    <Button type="submit" size="lg" className="w-full font-inter font-semibold" disabled={isSubmitting}>
+                    <Button type="submit" size="lg" className="w-full font-inter font-semibold bg-primary hover:bg-primary/90" disabled={isSubmitting}>
                       {isSubmitting ? (
                         <>
                           <Loader2 className="h-4 w-4 mr-2 animate-spin" />
@@ -317,7 +236,7 @@ const Contact = () => {
                     </Button>
 
                     <p className="font-inter text-xs text-center text-muted-foreground">
-                      We'll respond to your message within 24 hours
+                      We'll respond to your message as soon as possible.
                     </p>
                   </form>
                 </CardContent>
@@ -331,76 +250,30 @@ const Contact = () => {
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="font-poppins text-3xl md:text-4xl font-bold text-center mb-12">
-            Find Us On The Map
+            Find Us In Bugolobi
           </h2>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {locationsLoading ? (
-              <div className="col-span-2 flex items-center justify-center py-12">
-                <Loader2 className="h-8 w-8 animate-spin text-primary" />
-              </div>
-            ) : locations.length > 0 ? (
-              locations.map((location) => (
-                <Card key={location.id}>
-                  <CardHeader>
-                    <CardTitle className="font-poppins text-xl">{location.name}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    {location.google_maps_embed ? (
-                      <div
-                        className="rounded-lg overflow-hidden h-64"
-                        dangerouslySetInnerHTML={{ __html: location.google_maps_embed }}
-                      />
-                    ) : (
-                      <div className="bg-muted rounded-lg h-64 flex items-center justify-center">
-                        <p className="font-inter text-muted-foreground">Map not available</p>
-                      </div>
-                    )}
-                    {location.google_maps_url && (
-                      <a
-                        href={location.google_maps_url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        <Button variant="outline" className="w-full mt-4 font-inter">
-                          Get Directions
-                        </Button>
-                      </a>
-                    )}
-                  </CardContent>
-                </Card>
-              ))
-            ) : (
-              <>
-                <Card>
-                  <CardHeader>
-                    <CardTitle className="font-poppins text-xl">Mutungo Campus</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <div className="bg-muted rounded-lg h-64 flex items-center justify-center">
-                      <p className="font-inter text-muted-foreground">Google Maps - Mutungo</p>
-                    </div>
-                    <Button variant="outline" className="w-full mt-4 font-inter">
-                      Get Directions
+          <div className="max-w-4xl mx-auto">
+            <Card>
+              <CardContent className="p-0">
+                <div className="bg-muted rounded-lg h-96 flex flex-col items-center justify-center text-center p-8">
+                  <MapPin className="h-12 w-12 text-primary mb-4" />
+                  <h3 className="font-poppins text-2xl font-bold mb-2">Google Maps View</h3>
+                  <p className="font-inter text-muted-foreground mb-6 max-w-md">
+                    We are located along Port Bell Road in Bugolobi, Nakawa Division.
+                  </p>
+                  <a 
+                    href="https://www.google.com/maps/search/St.+Kizito+Primary+School+Bugolobi" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                  >
+                    <Button className="font-inter">
+                      Open in Google Maps
                     </Button>
-                  </CardContent>
-                </Card>
-
-                <Card>
-                  <CardHeader>
-                    <CardTitle className="font-poppins text-xl">Nsangi Campus</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <div className="bg-muted rounded-lg h-64 flex items-center justify-center">
-                      <p className="font-inter text-muted-foreground">Google Maps - Nsangi</p>
-                    </div>
-                    <Button variant="outline" className="w-full mt-4 font-inter">
-                      Get Directions
-                    </Button>
-                  </CardContent>
-                </Card>
-              </>
-            )}
+                  </a>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>

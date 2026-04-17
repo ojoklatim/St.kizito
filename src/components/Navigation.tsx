@@ -2,7 +2,7 @@ import { NavLink } from "./NavLink";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import EnrollNowDialog from "./EnrollNowDialog";
-import schoolBadge from "@/assets/school-badge-brown.png";
+import schoolBadge from "../assets/school-logo-final.png";
 import { useSiteContent } from "@/hooks/useSiteContent";
 
 const Navigation = () => {
@@ -12,13 +12,13 @@ const Navigation = () => {
   const navLinks = [
     { to: "/", label: "Home" },
     { to: "/about", label: "About Us" },
-    { to: "/programs", label: "Programs" },
-    { to: "/campuses", label: "Campuses" },
-    { to: "/gallery", label: "Gallery" },
-    { to: "/vlogs", label: "Vlogs" },
-    { to: "/blogs", label: "Blog" },
+    { to: "/academics", label: "Academics" },
     { to: "/admissions", label: "Admissions" },
-    { to: "/contact", label: "Contact" },
+    { to: "/student-life", label: "Student Life" },
+    { to: "/facilities", label: "Facilities" },
+    { to: "/gallery", label: "Gallery" },
+    { to: "/news", label: "News & Events" },
+    { to: "/contact", label: "Contact Us" },
   ];
 
   return (
@@ -27,16 +27,16 @@ const Navigation = () => {
         <div className="flex h-16 items-center justify-between">
           <NavLink to="/" className="flex items-center space-x-3">
             <img 
-              src={getFooterContent("brand", "logo", schoolBadge)} 
-              alt="Elyon School Badge" 
+              src={schoolBadge} 
+              alt="St. Kizito Primary School Badge" 
               className="h-12 w-12 object-contain" 
             />
             <div className="hidden sm:flex flex-col">
               <span className="font-poppins text-lg font-bold text-primary">
-                {getFooterContent("brand", "name", "Elyon Kindergarten & Primary School")}
+                {getFooterContent("brand", "name", "St. Kizito Primary School Bugolobi")}
               </span>
               <span className="font-inter text-xs text-muted-foreground italic">
-                {getFooterContent("brand", "motto", "\"In God We Trust\"")}
+                {getFooterContent("brand", "motto", "\"Study and Pray\"")}
               </span>
             </div>
           </NavLink>

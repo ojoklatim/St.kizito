@@ -47,15 +47,23 @@ const Home = () => {
             }}
             className="font-poppins text-5xl md:text-6xl lg:text-7xl font-bold mb-6"
           >
-            {getContent("hero", "title", "Welcome to Elyon Kindergarten and Primary School")}
+            {getContent("hero", "title", "St. Kizito Primary School Bugolobi")}
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4, duration: 0.6 }}
-            className="font-inter text-lg md:text-xl mb-8 max-w-2xl mx-auto"
+            className="font-inter text-lg md:text-xl mb-4 max-w-2xl mx-auto"
           >
-            {getContent("hero", "subtitle", "Nurturing young minds with quality Christian education in the heart of Kampala")}
+            {getContent("hero", "subtitle", "Nurturing responsible citizens through faith and excellence.")}
+          </motion.p>
+          <motion.p 
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.5, duration: 0.6 }}
+            className="font-serif text-xl md:text-2xl mb-8 italic text-accent font-bold"
+          >
+            Motto: "Study and Pray"
           </motion.p>
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
@@ -64,8 +72,13 @@ const Home = () => {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <Link to="/admissions">
-              <Button size="lg" variant="secondary" className="font-inter font-semibold hover:scale-105 transition-transform">
-                {getContent("hero", "button1_text", "Enroll Your Child")}
+              <Button size="lg" variant="secondary" className="font-inter font-semibold hover:scale-105 transition-transform bg-accent text-accent-foreground hover:bg-accent/90 border-none">
+                {getContent("hero", "button1_text", "Apply Now")}
+              </Button>
+            </Link>
+            <Link to="/about">
+              <Button size="lg" variant="outline" className="font-inter font-semibold hover:scale-105 transition-transform bg-white/10 text-white border-white hover:bg-white hover:text-primary">
+                {getContent("hero", "button2_text", "Learn More")}
               </Button>
             </Link>
           </motion.div>
@@ -75,30 +88,30 @@ const Home = () => {
       {/* About Snippet */}
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
+          <div className="max-w-4xl mx-auto text-center">
             <h2 className="font-poppins text-3xl md:text-4xl font-bold text-foreground mb-6">
-              {getContent("about_snippet", "title", "Building Bright Futures Since Our Founding")}
+              {getContent("about_snippet", "title", "A Legacy of Catholic Excellence")}
             </h2>
-            <p className="font-inter text-lg text-muted-foreground mb-8">
-              {getContent("about_snippet", "description", "At Elyon Kindergarten and Primary School, we provide a nurturing environment where children develop academically, spiritually, and socially. With campuses in Mutungo and Nsangi, we're committed to excellence in education rooted in Christian values.")}
+            <p className="font-inter text-lg text-muted-foreground mb-8 text-justify md:text-center">
+              {getContent("about_snippet", "description", "St. Kizito Primary School Bugolobi is a Catholic-founded mixed primary school located along Port Bell Road in Kampala, Uganda. Established in 1987 by Our Lady of Africa Parish, the school provides quality education rooted in Christian values, discipline, and academic excellence. We prepare pupils to grow intellectually, morally, socially, and spiritually while nurturing responsible citizens for the future.")}
             </p>
             <Link to="/about">
               <Button variant="default" className="font-inter">
-                Learn More About Us
+                View School History
               </Button>
             </Link>
           </div>
         </div>
       </section>
 
-      {/* Why Choose Elyon */}
+      {/* Highlights */}
       <section className="py-16">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="font-poppins text-3xl md:text-4xl font-bold text-center mb-12">
-            {getContent("why_choose", "title", "Why Choose Elyon School?")}
+            {getContent("why_choose", "title", "Our Core Highlights")}
           </h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
             <Suspense fallback={<Card className="h-full animate-pulse" />}>
               <Card3D>
                 <Card className="border-2 hover:border-primary transition-colors h-full">
@@ -107,34 +120,13 @@ const Home = () => {
                       whileHover={{ scale: 1.1, rotate: 5 }}
                       className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4"
                     >
-                      <BookOpen className="h-6 w-6 text-primary" />
+                      <Award className="h-6 w-6 text-primary" />
                     </motion.div>
-                    <h3 className="font-poppins text-xl font-semibold mb-2">
-                      {getContent("why_choose", "card1_title", "Quality Education")}
+                    <h3 className="font-poppins text-lg font-semibold mb-2">
+                      {getContent("why_choose", "card1_title", "Founded in 1987")}
                     </h3>
-                    <p className="font-inter text-sm text-muted-foreground">
-                      {getContent("why_choose", "card1_desc", "Comprehensive curriculum from Baby Class to Primary 7")}
-                    </p>
-                  </CardContent>
-                </Card>
-              </Card3D>
-            </Suspense>
-
-            <Suspense fallback={<Card className="h-full animate-pulse" />}>
-              <Card3D>
-                <Card className="border-2 hover:border-secondary transition-colors h-full">
-                  <CardContent className="pt-6 text-center">
-                    <motion.div 
-                      whileHover={{ scale: 1.1, rotate: -5 }}
-                      className="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4"
-                    >
-                      <Heart className="h-6 w-6 text-secondary" />
-                    </motion.div>
-                    <h3 className="font-poppins text-xl font-semibold mb-2">
-                      {getContent("why_choose", "card2_title", "Christian Values")}
-                    </h3>
-                    <p className="font-inter text-sm text-muted-foreground">
-                      {getContent("why_choose", "card2_desc", "Education grounded in faith and moral development")}
+                    <p className="font-inter text-xs text-muted-foreground">
+                      Over 35 years of educational heritage.
                     </p>
                   </CardContent>
                 </Card>
@@ -146,16 +138,16 @@ const Home = () => {
                 <Card className="border-2 hover:border-accent transition-colors h-full">
                   <CardContent className="pt-6 text-center">
                     <motion.div 
-                      whileHover={{ scale: 1.1, rotate: 5 }}
+                      whileHover={{ scale: 1.1, rotate: -5 }}
                       className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4"
                     >
-                      <Users className="h-6 w-6 text-accent" />
+                      <Heart className="h-6 w-6 text-accent" />
                     </motion.div>
-                    <h3 className="font-poppins text-xl font-semibold mb-2">
-                      {getContent("why_choose", "card3_title", "Caring Teachers")}
+                    <h3 className="font-poppins text-lg font-semibold mb-2">
+                      {getContent("why_choose", "card2_title", "Catholic-Based")}
                     </h3>
-                    <p className="font-inter text-sm text-muted-foreground">
-                      {getContent("why_choose", "card3_desc", "Dedicated educators who nurture every child's potential")}
+                    <p className="font-inter text-xs text-muted-foreground">
+                      Guided by the teachings of the Catholic Church.
                     </p>
                   </CardContent>
                 </Card>
@@ -167,16 +159,58 @@ const Home = () => {
                 <Card className="border-2 hover:border-primary transition-colors h-full">
                   <CardContent className="pt-6 text-center">
                     <motion.div 
-                      whileHover={{ scale: 1.1, rotate: -5 }}
+                      whileHover={{ scale: 1.1, rotate: 5 }}
                       className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4"
                     >
-                      <Award className="h-6 w-6 text-primary" />
+                      <Users className="h-6 w-6 text-primary" />
                     </motion.div>
-                    <h3 className="font-poppins text-xl font-semibold mb-2">
-                      {getContent("why_choose", "card4_title", "Two Campuses")}
+                    <h3 className="font-poppins text-lg font-semibold mb-2">
+                      {getContent("why_choose", "card3_title", "Moral Development")}
                     </h3>
-                    <p className="font-inter text-sm text-muted-foreground">
-                      {getContent("why_choose", "card4_desc", "Convenient locations in Mutungo and Nsangi")}
+                    <p className="font-inter text-xs text-muted-foreground">
+                      Nurturing discipline and strong values.
+                    </p>
+                  </CardContent>
+                </Card>
+              </Card3D>
+            </Suspense>
+
+            <Suspense fallback={<Card className="h-full animate-pulse" />}>
+              <Card3D>
+                <Card className="border-2 hover:border-accent transition-colors h-full">
+                  <CardContent className="pt-6 text-center">
+                    <motion.div 
+                      whileHover={{ scale: 1.1, rotate: -5 }}
+                      className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4"
+                    >
+                      <BookOpen className="h-6 w-6 text-accent" />
+                    </motion.div>
+                    <h3 className="font-poppins text-lg font-semibold mb-2">
+                      {getContent("why_choose", "card4_title", "Academic Excellence")}
+                    </h3>
+                    <p className="font-inter text-xs text-muted-foreground">
+                      Consistently high performance in UNEB exams.
+                    </p>
+                  </CardContent>
+                </Card>
+              </Card3D>
+            </Suspense>
+
+            <Suspense fallback={<Card className="h-full animate-pulse" />}>
+              <Card3D>
+                <Card className="border-2 hover:border-primary transition-colors h-full">
+                  <CardContent className="pt-6 text-center">
+                    <motion.div 
+                      whileHover={{ scale: 1.1, rotate: 5 }}
+                      className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4"
+                    >
+                      <Heart className="h-6 w-6 text-primary" />
+                    </motion.div>
+                    <h3 className="font-poppins text-lg font-semibold mb-2">
+                      {getContent("why_choose", "card5_title", "Holistic Growth")}
+                    </h3>
+                    <p className="font-inter text-xs text-muted-foreground">
+                      Developing intellectual, physical, and social abilities.
                     </p>
                   </CardContent>
                 </Card>
@@ -186,40 +220,33 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Programs Preview */}
+      {/* Academics Preview */}
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="font-poppins text-3xl md:text-4xl font-bold text-center mb-12">
-            {getContent("programs", "title", "Our Programs")}
+            {getContent("programs", "title", "Academic Programs")}
           </h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <motion.div
-              initial={{ opacity: 0, x: -50 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
             >
               <Suspense fallback={<Card className="h-full animate-pulse" />}>
                 <Card3D>
-                  <Card className="overflow-hidden hover:shadow-lg transition-shadow h-full">
-                    {getContent("programs", "kindergarten_image", "") && (
-                      <img 
-                        src={getContent("programs", "kindergarten_image", "")} 
-                        alt="Kindergarten students learning" 
-                        className="w-full h-48 object-cover" 
-                      />
-                    )}
+                  <Card className="overflow-hidden hover:shadow-lg transition-shadow h-full border-t-4 border-primary">
                     <CardContent className="p-6">
                       <h3 className="font-poppins text-2xl font-semibold mb-3">
-                        {getContent("programs", "kindergarten_title", "Kindergarten")}
+                        {getContent("programs", "lower_title", "Lower Primary")}
                       </h3>
                       <p className="font-inter text-muted-foreground mb-4">
-                        {getContent("programs", "kindergarten_desc", "Baby Class, Nursery, and Early Learning programs designed for ages 2-5")}
+                        Primary 1 through Primary 3. Focusing on literacy, numeracy, and foundational life skills.
                       </p>
-                      <Link to="/programs">
+                      <Link to="/academics">
                         <Button variant="outline" className="font-inter hover:scale-105 transition-transform">
-                          Learn More
+                          View Curriculum
                         </Button>
                       </Link>
                     </CardContent>
@@ -229,29 +256,49 @@ const Home = () => {
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6 }}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.1 }}
               viewport={{ once: true }}
             >
               <Suspense fallback={<Card className="h-full animate-pulse" />}>
                 <Card3D>
-                  <Card className="overflow-hidden hover:shadow-lg transition-shadow h-full">
-                    {getContent("programs", "primary_image", "") && (
-                      <img 
-                        src={getContent("programs", "primary_image", "")} 
-                        alt="Primary school students" 
-                        className="w-full h-48 object-cover" 
-                      />
-                    )}
+                  <Card className="overflow-hidden hover:shadow-lg transition-shadow h-full border-t-4 border-accent">
                     <CardContent className="p-6">
                       <h3 className="font-poppins text-2xl font-semibold mb-3">
-                        {getContent("programs", "primary_title", "Primary School")}
+                        {getContent("programs", "upper_title", "Upper Primary")}
                       </h3>
                       <p className="font-inter text-muted-foreground mb-4">
-                        {getContent("programs", "primary_desc", "Primary 1 through Primary 7 with emphasis on academic excellence")}
+                        Primary 4 through Primary 7. Intensive preparation for PLE with balanced co-curricular activities.
                       </p>
-                      <Link to="/programs">
+                      <Link to="/academics">
+                        <Button variant="outline" className="font-inter hover:scale-105 transition-transform">
+                          View Curriculum
+                        </Button>
+                      </Link>
+                    </CardContent>
+                  </Card>
+                </Card3D>
+              </Suspense>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              viewport={{ once: true }}
+            >
+              <Suspense fallback={<Card className="h-full animate-pulse" />}>
+                <Card3D>
+                  <Card className="overflow-hidden hover:shadow-lg transition-shadow h-full border-t-4 border-primary">
+                    <CardContent className="p-6">
+                      <h3 className="font-poppins text-2xl font-semibold mb-3">
+                        {getContent("programs", "religious_title", "Religious Formation")}
+                      </h3>
+                      <p className="font-inter text-muted-foreground mb-4">
+                        Catholic Catechism classes and spiritual guidance for holistic moral development.
+                      </p>
+                      <Link to="/academics">
                         <Button variant="outline" className="font-inter hover:scale-105 transition-transform">
                           Learn More
                         </Button>
@@ -269,20 +316,20 @@ const Home = () => {
       <section className="py-16 bg-gradient-to-r from-primary to-primary/90 text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-poppins text-3xl md:text-4xl font-bold mb-6">
-            {getContent("cta", "title", "Ready to Join Our Community?")}
+            {getContent("cta", "title", "Apply Today for the Next Intake")}
           </h2>
           <p className="font-inter text-lg mb-8 max-w-2xl mx-auto">
-            {getContent("cta", "description", "Give your child the gift of quality education in a nurturing Christian environment")}
+            {getContent("cta", "description", "Join a community dedicated to academic excellence and moral integrity. We are now accepting admissions.")}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/admissions">
-              <Button size="lg" variant="secondary" className="font-inter font-semibold">
+              <Button size="lg" variant="secondary" className="font-inter font-semibold bg-accent text-accent-foreground hover:bg-accent/90 border-none">
                 Start Enrollment
               </Button>
             </Link>
             <Link to="/contact">
               <Button size="lg" variant="outline" className="font-inter font-semibold bg-white/10 text-white border-white hover:bg-white hover:text-primary">
-                Schedule a Visit
+                Contact Office
               </Button>
             </Link>
           </div>
